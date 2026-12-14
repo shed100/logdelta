@@ -1,0 +1,4 @@
+12-11 12:00:00.012  4200  4201 I Audio: started
+12-11 12:00:00.100  4200  4201 W Audio: buffer low
+12-11 12:00:01.100  4200  4201 W Audio: buffer low
+2026-12-11T12:00:02Z ERROR Device timeout
